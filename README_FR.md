@@ -10,12 +10,13 @@
 
 **Measurement → Station → Evidence**
 
+[![Evidence Pack EU AI Act](https://img.shields.io/badge/EU_AI_Act-d%C3%A9monstration_Evidence_Pack-D4A545?style=flat-square)](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)
 [![Measurement](https://img.shields.io/badge/Measurement-Mesurer-2563eb?style=flat-square)](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/README_FR.md)
 [![Station](https://img.shields.io/badge/Station-Observer-0f766e?style=flat-square)](https://github.com/neomundi-io/neomundi-station-public/blob/main/README.fr.md)
 [![Evidence](https://img.shields.io/badge/Evidence-Verifier-D4A545?style=flat-square)](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/README.fr.md)
 [![Use cases](https://img.shields.io/badge/Cas_d_usage-Explorer-64748b?style=flat-square)](https://github.com/neomundi-io/neomundi-use-cases/blob/main/README_FR.md)
 
-**[API](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** · **[Créer un compte](https://controltower.neomundi.io/welcome)**
+**[Voir l'Evidence Pack](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Télécharger et vérifier](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[API](https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md)** · **[Créer un compte](https://controltower.neomundi.io/welcome)**
 
 </div>
 
@@ -54,6 +55,30 @@ Une organisation doit pouvoir expliquer ce que ses IA ont produit, dans quelles 
 | **[Evidence](https://github.com/neomundi-io/neomundi-evidence-gateway)** | Vérification de l'intégrité d'archives, traçabilité des artefacts et contrôle d'attestations Ed25519. | [Mode d'emploi](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.fr.md) · [Démonstration](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/verifier/README.fr.md#contrôler-nos-chiffres--les-quatre-commandes) |
 
 **Ce qui est démontré :** une qualification expérimentale réelle Q-2 a traversé Measurement → Station → Evidence, avec attestation Ed25519 vérifiée. Verdict technique positif sur les contrôles exécutés ; **verdict global Q-2 PARTIAL**. **Le dossier source demeure privé et aucun chiffre Q-2 n'est publié** : cette qualification n'est donc pas re-vérifiable depuis l'extérieur. Ce qui l'est, en revanche, c'est la surface de vérification elle-même — spécification, corpus de conformité gelé et vérificateurs : voir [ce qui a été mesuré, et contre quelle révision](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/references/VERIFICATION_RESULTS.fr.md) et [ce que cela n'établit toujours pas](https://github.com/neomundi-io/neomundi-evidence-gateway/blob/main/references/LIMITS.fr.md).
+
+## Voir un dossier de preuve EU AI Act structuré — et ce qu'il n'établit pas
+
+🟢 **Un exemple réel est publié**, et ce dépôt en est la porte d'entrée documentaire.
+**[Démonstration interactive →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/)** · **[Télécharger et vérifier →](https://neomundi-io.github.io/neomundi-evidence-gateway/demo/#verify)** · **[Vérificateur indépendant →](https://github.com/neomundi-io/neomundi-evidence-gateway/tree/main/verifier)**
+
+Il a été bâti sur **248 observations instrumentées** d'un dossier gelé, mesurées en version de mesure `3.5.0`. Il porte un PDF de direction, un rapport de preuve détaillé, le pack complet lisible par machine et un manifeste SHA-256. Sans compte, sans clé d'API, sans appel facturé.
+
+🔴 **À lire avec la matrice d'obligations ci-dessous, pas à sa place.**
+
+| Dans ce dossier | Résultat |
+|---|---|
+| exigences examinées | **30** |
+| exigences **entièrement documentées par la mesure** | 🔴 **0** |
+| correspondances **relues par un juriste** | 🔴 **0 sur 30** |
+| observations portant un contrat signé, vérifiable sans clé | 🟢 **248 sur 248** |
+
+⚠ **Ces zéros sont le résultat, pas un oubli**, et c'est précisément pourquoi cette page distingue l'*apport technique possible* de la *conformité*. Un dossier qui ne documente entièrement aucune exigence par la mesure documente tout de même **ce qui a été mesuré, ce qui ne l'a pas été, et ce que la mesure n'établit pas** — c'est l'apport que ce dépôt revendique, et le seul.
+
+⚠ **C'est un pack de démonstration, pas une offre client.** Un engagement client exige son propre périmètre, sa propre instrumentation et sa propre qualification. La qualification réglementaire employée dans l'exemple est une **hypothèse illustrative, pas une détermination juridique**.
+
+🔴 **Un Evidence Pack ne constitue ni une certification, ni une déclaration de conformité, ni un avis juridique.** Rien sur cette page, et rien dans ce pack, n'est un verdict de conformité.
+
+Le pack, les rapports et le vérificateur vivent dans [`neomundi-evidence-gateway`](https://github.com/neomundi-io/neomundi-evidence-gateway) ; ils ne sont **pas** dupliqués ici. Le moteur qui produit un dossier est privé.
 
 ## Où ces preuves peuvent être utiles
 
